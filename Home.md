@@ -6,6 +6,8 @@ Welcome to the 5143-Operating-Systems wiki!
 (high level definitions)
 
 - Kernel: A kernel is a central component of an operating system that manages the operations of computers and hardware. It basically manages operations of memory and CPU time. It is a core component of an operating system. Kernel acts as a bridge between applications and data processing performed at the hardware level using inter-process communication and system calls.
+![](<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Kernel_Layout.svg/1200px-Kernel_Layout.svg.png" alt="Kernel Layout" width="500">)
+
 - System Calls
 - User Mode vs. Kernel Mode
 - Bootstrapping/Boot Process
