@@ -11,8 +11,12 @@ Welcome to the 5143-Operating-Systems wiki!
 
 - System Calls: A system call is a mechanism used by programs to request services from the operating system (OS). In simpler terms, it is a way for a program to interact with the underlying system, such as accessing hardware resources or performing privileged operations.
 
-A user program can interact with the operating system using a system call. A number of services are requested by the program, and the OS responds by launching a number of systems calls to fulfill the request. A system call can be written in high-level languages like C or Pascal or in assembly language. If a high-level language is used, the operating system may directly invoke system calls, which are predefined functions.
-![](https://tse3.mm.bing.net/th?id=OIP.M2_CcI13cA4Vt_QvnTcdLgHaFJ&pid=Api&P=0&h=180)
+  A user program can interact with the operating system using a system call. A number of services are requested by the program, and the OS responds by 
+  launching a number of systems calls to fulfill the request. A system call can be written in high-level languages like C or Pascal or in assembly 
+  language. If a high-level language is used, the operating system may directly invoke system calls, which are predefined functions.
+
+  ![](https://tse3.mm.bing.net/th?id=OIP.M2_CcI13cA4Vt_QvnTcdLgHaFJ&pid=Api&P=0&h=180)
+
 - User Mode vs. Kernel Mode
 - Bootstrapping/Boot Process
 - Operating System Types:
