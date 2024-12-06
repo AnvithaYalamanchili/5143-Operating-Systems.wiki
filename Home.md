@@ -17,8 +17,9 @@ Welcome to the 5143-Operating-Systems wiki!
 
   ![](https://tse3.mm.bing.net/th?id=OIP.M2_CcI13cA4Vt_QvnTcdLgHaFJ&pid=Api&P=0&h=180)
 
-- User Mode vs. Kernel Mode
-- Bootstrapping/Boot Process
+- User Mode vs. Kernel Mode: 
+
+- Bootstrapping/Boot Process: 
 - Operating System Types:
   - Batch Systems
   - Time-Sharing Systems
