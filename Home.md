@@ -17,15 +17,28 @@ Welcome to the 5143-Operating-Systems wiki!
 
   ![](https://tse3.mm.bing.net/th?id=OIP.M2_CcI13cA4Vt_QvnTcdLgHaFJ&pid=Api&P=0&h=180)
 
-- User Mode vs. Kernel Mode: 
+- User Mode vs. Kernel Mode: In user mode, the application program do not have direct access to system resources. In user mode, a single process fails if an interrupt occurs.   In order to access the resources, a system call must be made. User mode is also known as the unprivileged mode, restricted mode, or slave mode. In user mode, all processes get separate virtual address space. In kernel mode, the program has direct and unrestricted access to system resources. In Kernel mode, the whole operating system might go down if an interrupt occurs. Kernel mode is also known as the master mode, privileged mode, or system mode. In kernel mode, all processes share a single virtual address space.
 
-- Bootstrapping/Boot Process: 
+
+- Bootstrapping/Boot Process:  The bootstrapping process in an operating system is the sequence of steps a computer follows to initialize hardware and load the operating system into memory, starting with firmware execution and transitioning control to the OS kernel.
 - Operating System Types:
-  - Batch Systems
-  - Time-Sharing Systems
-  - Real-Time Operating Systems
-  - Distributed Operating Systems
-  - Embedded Systems
+  - Batch Systems: In batch operating system the jobs were performed in batches. This means Jobs having similar requirements are grouped and executed as a group to speed up processing. Users using batch operating systems do not interact with the computer directly. 
+
+![](https://media.geeksforgeeks.org/wp-content/uploads/20240521111514/Batch-OS.png)
+
+  - Time-Sharing Systems: A time-shared operating system uses CPU scheduling and [multi-programming](https://www.geeksforgeeks.org/difference-between-multitasking-multithreading-and-multiprocessing/) to provide each user with a small portion of a shared computer at once. Each user has at least one separate program in memory. A program is loaded into memory and executes, it performs a short period of time either before completion or to complete I/O. This short period of time during which the user gets the attention of the [CPU ](https://www.geeksforgeeks.org/cpu-scheduling-in-operating-systems/)is known as time slice, time slot, or quantum.
+
+![](https://media.geeksforgeeks.org/wp-content/uploads/20200524180155/Capture2210.png)
+
+  - Real-Time Operating Systems: A real-time operating system (RTOS) is a special kind of operating system designed to handle tasks that need to be completed quickly and on time. Unlike general-purpose operating systems (GPOS), which are good at multitasking and user interaction, RTOS focuses on doing things in real time.
+
+![](https://tse2.mm.bing.net/th?id=OIP.BfcY2lts3WC21wTDx3Ch4gHaId&pid=Api&P=0&h=180)
+
+  - Distributed Operating Systems: In a Distributed Operating System, multiple CPUs are utilized, but for end-users, it appears as a typical centralized operating system. It enables the sharing of various resources such as CPUs, disks, network interfaces, nodes, and computers across different sites, thereby expanding the available data within the entire system.
+
+![](https://media.geeksforgeeks.org/wp-content/uploads/20240429162227/Distributed-Operating-System_1.webp)
+
+  - Embedded Systems: An Embedded System is a system that has software embedded into computer-hardware, which makes a system dedicated for a variety of application or specific part of an application or product or part of a larger system.
 
 ### 2. Process Management
 
